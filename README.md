@@ -3,6 +3,10 @@
 ## Overview
 Animated Digital Clock is a simple and responsive web application built using HTML, CSS, and JavaScript. It displays the current time (hours, minutes, and seconds) with smooth sliding digit animations and highlights the active numbers for a modern user experience.
 
+## Live Demo
+
+click at  https://divyanshugupta72688.github.io/digital-clock/
+
 ## Features
 - Real-time clock updates every second
 - Smooth sliding animation for digits
